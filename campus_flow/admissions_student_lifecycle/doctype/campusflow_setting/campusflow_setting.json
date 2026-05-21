@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-21 18:02:29.193632",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "organisation_name",
+  "section_break_vajn",
+  "contact_number",
+  "column_break_gkma",
+  "academic_year",
+  "section_break_eurb",
+  "organisation_address"
+ ],
+ "fields": [
+  {
+   "fieldname": "organisation_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Organisation Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_vajn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "contact_number",
+   "fieldtype": "Data",
+   "label": "Contact Number"
+  },
+  {
+   "fieldname": "column_break_gkma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Data",
+   "label": "Academic Year"
+  },
+  {
+   "fieldname": "section_break_eurb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "organisation_address",
+   "fieldtype": "Small Text",
+   "label": "Organisation Address"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-05-21 18:06:53.229500",
+ "modified_by": "Administrator",
+ "module": "Admissions Student Lifecycle",
+ "name": "CampusFlow Setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
