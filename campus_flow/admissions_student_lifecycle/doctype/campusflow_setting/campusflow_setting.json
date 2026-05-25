@@ -28,7 +28,8 @@
   {
    "fieldname": "contact_number",
    "fieldtype": "Data",
-   "label": "Contact Number"
+   "label": "Contact Number",
+   "length": 10
   },
   {
    "fieldname": "column_break_gkma",
@@ -37,7 +38,8 @@
   {
    "fieldname": "academic_year",
    "fieldtype": "Data",
-   "label": "Academic Year"
+   "label": "Academic Year",
+   "length": 4
   },
   {
    "fieldname": "section_break_eurb",
@@ -53,7 +55,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-05-21 18:06:53.229500",
+ "modified": "2026-05-26 03:56:31.167466",
  "modified_by": "Administrator",
  "module": "Admissions Student Lifecycle",
  "name": "CampusFlow Setting",
