@@ -1,0 +1,1 @@
+# whitelisted APIs / endpoints => external access
