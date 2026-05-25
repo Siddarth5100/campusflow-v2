@@ -17,3 +17,12 @@ class AdmissionApplication(Document):
         &nbsp;Once verified, will revert back
         """
         )
+
+    def on_submit(self):
+        # admission application status mail
+        frappe.enqueue(
+            "campusflow.tasks.send_confirmation_email",
+            queue = "short",
+            doc_name = self.name,
+            enqueue_after_commit = True
+        )
