@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "format: {level}-{program_name}",
+ "autoname": "field:program_name",
  "creation": "2026-05-21 17:58:15.996764",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -40,6 +40,7 @@
    "default": "0",
    "fieldname": "is_group",
    "fieldtype": "Check",
+   "in_list_view": 1,
    "label": "Is Group"
   },
   {
@@ -59,7 +60,8 @@
    "fieldname": "program_name",
    "fieldtype": "Data",
    "label": "Program Name",
-   "reqd": 1
+   "reqd": 1,
+   "unique": 1
   },
   {
    "fieldname": "level",
@@ -74,11 +76,11 @@
  "index_web_pages_for_search": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2026-05-21 18:00:05.589541",
+ "modified": "2026-05-26 03:51:16.068315",
  "modified_by": "Administrator",
  "module": "Admissions Student Lifecycle",
  "name": "Program",
- "naming_rule": "Expression (old style)",
+ "naming_rule": "By fieldname",
  "nsm_parent_field": "parent_program",
  "owner": "Administrator",
  "permissions": [
