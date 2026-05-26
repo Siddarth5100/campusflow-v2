@@ -1,13 +1,14 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "format: {academic_year}-{program}",
  "creation": "2026-05-26 04:16:02.999620",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
   "section_break_9eyo",
-  "program",
   "academic_year",
+  "program",
   "components",
   "total_amount"
  ],
@@ -19,6 +20,7 @@
   {
    "fieldname": "program",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Program",
    "options": "Program"
   },
@@ -34,6 +36,7 @@
    "description": "Fees to pay",
    "fieldname": "total_amount",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Total Amount",
    "non_negative": 1,
    "precision": "2"
@@ -48,10 +51,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-26 04:47:46.879911",
+ "modified": "2026-05-26 10:54:24.230233",
  "modified_by": "Administrator",
  "module": "Fees Finance",
  "name": "Fee Structure",
+ "naming_rule": "Expression (old style)",
  "owner": "Administrator",
  "permissions": [
   {
