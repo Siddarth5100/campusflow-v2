@@ -29,8 +29,7 @@
    "fieldname": "academic_year",
    "fieldtype": "Data",
    "label": "Academic Year",
-   "read_only": 1,
-   "unique": 1
+   "read_only": 1
   },
   {
    "description": "Fees to pay",
@@ -51,7 +50,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-26 10:54:24.230233",
+ "modified": "2026-05-26 11:35:21.695653",
  "modified_by": "Administrator",
  "module": "Fees Finance",
  "name": "Fee Structure",
